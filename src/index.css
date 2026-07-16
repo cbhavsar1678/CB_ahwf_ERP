@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Custom palette matching Aussie Home Water specs */
+  --color-brand-navy-950: #020b18;
+  --color-brand-navy-900: #041226; /* Aussie primary dark blue */
+  --color-brand-navy-800: #082142;
+  --color-brand-navy-700: #0c3162;
+  --color-brand-navy-600: #004da1; /* Darker Blue Accent */
+  --color-brand-navy-500: #0151aa; /* Primary Color */
+  --color-brand-navy-400: #3b87eb;
+  --color-brand-navy-300: #6cc0f3; /* Light Sky Blue Accent */
+  --color-brand-navy-200: #9cd5f7;
+  --color-brand-navy-100: #cce9fa;
+  --color-brand-navy-50:  #ebf7fe;
+
+  --color-brand-blue-950: #000c1c;
+  --color-brand-blue-900: #001c40;
+  --color-brand-blue-800: #004da1; /* Darker Blue Accent */
+  --color-brand-blue-700: #004694;
+  --color-brand-blue-600: #0151aa; /* Primary Color */
+  --color-brand-blue-500: #0151aa; /* Primary Color */
+  --color-brand-blue-400: #6cc0f3; /* Light Sky Blue */
+  --color-brand-blue-300: #6cc0f3; /* Light Sky Blue */
+  --color-brand-blue-200: #99d6ff;
+  --color-brand-blue-100: #cceeff;
+  --color-brand-blue-50:  #f0f9ff;
+
+  --color-brand-gold-950: #291a00;
+  --color-brand-gold-900: #4d3100;
+  --color-brand-gold-800: #734a00;
+  --color-brand-gold-700: #9e6500;
+  --color-brand-gold-600: #c47e00;
+  --color-brand-gold-500: #fa9f00; /* Aussie Gold / Amber highlight */
+  --color-brand-gold-400: #ffb833;
+  --color-brand-gold-300: #ffd066;
+  --color-brand-gold-200: #ffe399;
+  --color-brand-gold-100: #fff2cc;
+  --color-brand-gold-50:  #fffbf0;
+}

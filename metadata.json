@@ -1,0 +1,6 @@
+{
+  "name": "AHWF CRM",
+  "description": "Aussie Home Water CRM & Enterprise Admin Panel with Field Service dispatch, sub matrix, and telemetry tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
